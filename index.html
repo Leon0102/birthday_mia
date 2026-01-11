@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday 🎉</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fireworks.css">
+</head>
+<body>
+    <!-- JOURNEY INTRO -->
+    <div id="journey-intro">
+        <div class="journey-scene">
+            <div class="city-container">
+                <div class="city-layer layer-far">
+                    <div class="building" style="--height: 150px; --delay: 0.1s;"></div>
+                    <div class="building" style="--height: 200px; --delay: 0.3s;"></div>
+                    <div class="building" style="--height: 120px; --delay: 0.5s;"></div>
+                    <div class="building" style="--height: 180px; --delay: 0.7s;"></div>
+                </div>
+                <div class="city-layer layer-mid">
+                    <div class="building" style="--height: 250px; --delay: 0.2s;"></div>
+                    <div class="building" style="--height: 300px; --delay: 0.4s;"></div>
+                    <div class="building" style="--height: 220px; --delay: 0.6s;"></div>
+                    <div class="building" style="--height: 280px; --delay: 0.8s;"></div>
+                </div>
+                <div class="city-layer layer-near">
+                    <div class="building" style="--height: 350px; --delay: 0.15s;"></div>
+                    <div class="building" style="--height: 400px; --delay: 0.35s;"></div>
+                    <div class="building" style="--height: 280px; --delay: 0.55s;"></div>
+                </div>
+            </div>
+            <div class="journey-particles" id="particles-container"></div>
+            <div class="journey-message">
+                <h1>✨ Happy Birthday! ✨</h1>
+                <p>Taking you on a journey around the world...</p>
+                <div class="loading-bar">
+                    <div class="loading-progress" id="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="main-content">
+        <!-- Background stars are added by JS -->
+        
+        <div class="birthday-header">
+            <h1 class="birthday-title">🎂 Happy Birthday Mia! 🎉</h1>
+            <div class="birthday-wishes">
+                <p class="wish-line">Chúc em sinh nhật vui vẻ, luôn xinh đẹp và rạng rỡ! ✨</p>
+                <p class="wish-line">Mãi mãi tràn đầy niềm vui, hạnh phúc và thành công! 🌸</p>
+                <p class="wish-line">Mọi ước mơ của em đều trở thành hiện thực! 💫</p>
+                <p class="wish-line love">💝 Yêu em nhiều lắm! 💝</p>
+            </div>
+        </div>
+
+        <div class="fireworks-container" id="fireworks-container">
+            <canvas id="fireworks-canvas"></canvas>
+            <div class="heart-center" id="heart-center">💖</div>
+            <div class="photo-burst-container" id="photo-burst"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&larr;</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">&rarr;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+        </div>
+    </div>
+
+    <script src="fireworks.js"></script>
+</body>
+</html>
